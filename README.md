@@ -12,6 +12,7 @@ This repository collects short, verifiable records of contributions I made to mu
 
 | Project | PR | One-line impact |
 |---|---:|---|
+| Apogee | [#828](contributions/apogee.md) | Redacted URL fragments in logs to prevent exposure of tokens, authorization codes, and route state. |
 | Avenx.js | [#2407](contributions/Avenx-js.md) | Preserved page state during CSS-only live updates in `avenx serve`, with confirmation and failure handling. |
 | CodeGraphContext | [#1629](contributions/codegraphcontext.md) | Fixed anonymous JS/TS callback attribution so call graphs keep the correct enclosing function context. |
 | InnerHue | [#352](contributions/innnerhue.md) | Made navigation sticky across pages and fixed the contributors page JSX issue during review. |
