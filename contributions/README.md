@@ -5,6 +5,7 @@ This folder contains individual contribution write-ups. Each file documents the 
 Files:
 - apogee.md
 - Avenx-js.md
+- Avenx-js-c2.md
 - codegraphcontext.md
 - innnerhue.md
 - mergeship.md
