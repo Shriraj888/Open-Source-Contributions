@@ -13,6 +13,7 @@ This repository collects short, verifiable records of contributions I made to mu
 | Project | PR | One-line impact |
 |---|---:|---|
 | Bash Fighter | [#267](contributions/bash-fighter.md) | Kept session-end deduplication bounded while retaining recent keys through oldest-first eviction. |
+| Bitfocus Companion | [#4652](contributions/bitfocus-companion.md) | Added independent gauge marker values with backward-compatible fallback behavior. |
 | Apogee | [#828](contributions/apogee.md) | Redacted URL fragments in logs to prevent exposure of tokens, authorization codes, and route state. |
 | Avenx.js | [#2407](contributions/Avenx-js.md) | Preserved page state during CSS-only live updates in `avenx serve`, with confirmation and failure handling. |
 | Avenx.js | [#2449](contributions/Avenx-js-c2.md) | Added accessible route focus management and polite screen-reader announcements with application opt-outs. |

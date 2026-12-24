@@ -3,6 +3,7 @@
 This folder contains individual contribution write-ups. Each file documents the problem, the change, tests added, and the impact.
 
 Files:
+- bitfocus-companion.md
 - apogee.md
 - Avenx-js.md
 - bash-fighter.md
